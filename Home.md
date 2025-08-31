@@ -1,4 +1,6 @@
-<html>![](![Dr. M. Chandrashekar Swami](https://github.com/DrMChandrashekar/cmatham/blob/main/MCS%20PHOTO-2.jpg))
+
+![Dr. M. Chandrashekar Swami](https://github.com/DrMChandrashekar/cmatham/blob/main/MCS%20PHOTO-2.jpg?raw=true)
+
 <body>
 <!--StartFragment-->
 <html xmlns:v="urn:schemas-microsoft-com:vml"
